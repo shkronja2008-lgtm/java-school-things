@@ -14,5 +14,6 @@ public class loja{
             }
         }while(numri!=sekreti);
         System.out.println("Urime! e gjetet numrin sekret");
+        lexo.close();
     }
 }
