@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class loja{
     public static void main(String[] args){
-        int sekreti=19;
+        int sekreti= (int)(Math.random() * 100) + 1;
         int numri;
         Scanner lexo = new Scanner(System.in);
         do{
