@@ -1,10 +1,15 @@
 public class fori {
     public static void main(String[] args){
-        for(int i=1; i<=20; i++){
-            if(i==2 || i==8 || i==18){
+        for(int x=1; x<=6; x++){
+            if(x==1 || x==2 || x==3 || x==4){
                 continue;
+
             }
-            System.out.println("numri"+i);
+            for(int y=1; y<=10;y++){
+                System.out.println(x+"x"+y+"="+(x*y));
+
+            }
+         }
         }
     }
-}
+
