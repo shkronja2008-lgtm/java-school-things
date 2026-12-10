@@ -1,15 +1,14 @@
 public class fori {
     public static void main(String[] args){
-        for(int x=1; x<=6; x++){
-            if(x==1 || x==3 || x==4){
-                continue;
-            }
-           
-            for(int y=1; y<=10;y++){
-                System.out.println(x+"x"+y+"="+(x*y));
-
-            }
-         }
+       for(int x=1; x<=10; x++){
+        for(int y=1; y<=10-x; y++){
+            System.out.print(" ");
+        }
+        for(int z=1; z<=x*2;z++){
+            System.out.print("*");
+        }
+        System.out.println();
+       }
         }
     }
 
