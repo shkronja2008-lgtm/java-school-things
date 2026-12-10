@@ -1,12 +1,10 @@
 public class fori {
     public static void main(String[] args){
-        int totali =1;
-        for(int i=10; i>=1; i--){
-            totali*=i;
-     
+        for(int i=1; i<=20; i++){
+            if(i==13){
+                break;
+            }
+            System.out.println("numri"+i);
         }
-    
-    System.out.println("10!="+totali);
-}
-    
+    }
 }
