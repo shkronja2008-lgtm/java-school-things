@@ -49,6 +49,6 @@ public class atm {
         
     
     lexo.close();
-    }
     
     }
+}
