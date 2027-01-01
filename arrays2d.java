@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 public class arrays2d {
     public static void main(String[] args) {
         Scanner lexo = new Scanner(System.in);
